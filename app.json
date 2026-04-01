@@ -1,0 +1,38 @@
+{
+  "expo": {
+    "name": "LPC Events",
+    "slug": "lpc-events",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "primaryColor": "#2D5F8A",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#2D5F8A"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "edu.laspositascollege.events"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#2D5F8A"
+      },
+      "edgeToEdgeEnabled": true,
+      "package": "edu.laspositascollege.events"
+    },
+    "web": {
+      "bundler": "metro",
+      "favicon": "./assets/favicon.png"
+    },
+    "scheme": "lpc-events",
+    "plugins": [
+      "expo-router",
+      "expo-secure-store"
+    ]
+  }
+}
